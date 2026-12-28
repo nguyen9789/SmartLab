@@ -1,6 +1,6 @@
 'use strict';
 // Only public, static assets are cached. Never intercept Firebase data/auth requests.
-const CACHE = 'smartlab-pwa-public-v3-1';
+const CACHE = 'smartlab-pwa-public-v3-2';
 const SCOPE = self.registration.scope;
 const asset = name => new URL(name, SCOPE).href;
 const publicFiles = ['offline.html','icon-192.png','icon-512.png','icon-maskable-512.png'];
